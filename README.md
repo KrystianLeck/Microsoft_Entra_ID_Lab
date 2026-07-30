@@ -33,12 +33,10 @@ Provisioned two distinct user identities with specific organizational attributes
 
 #### 📸 Documentation:
 * **Jan Kowalski Creation & Attributes:**  
-  ![Jan Kowalski Creation](img/01_jan_kowalski_creation.png)  
-  ![Jan Kowalski Attributes](img/02_jan_kowalski_attributes.png)
+  ![Jan Kowalski Attributes](img/01.png)
 
-* **Anna Nowak Creation & Attributes:**  
-  ![Anna Nowak Creation](img/03_anna_nowak_creation.png)  
-  ![Anna Nowak Attributes](img/04_anna_nowak_attributes.png)
+* **Anna Nowak Creation & Attributes:** 
+  ![Anna Nowak Attributes](img/02.png)
 
 ---
 
@@ -54,13 +52,13 @@ Implemented group-based access structure adhering to the Principle of Least Priv
 
 #### 📸 Documentation:
 * **Security Group Creation & Member Assignment:**  
-  ![SG-IT-Helpdesk Member Addition](img/05_sg_it_helpdesk.png)  
-  ![SG-HR-Dept Member Addition](img/06_sg_hr_dept.png)  
-  ![Active Security Groups Overview](img/07_groups_overview.png)
+  ![SG-IT-Helpdesk Member Addition](img/03.png)  
+  ![SG-HR-Dept Member Addition](img/04.png)  
+  ![Active Security Groups Overview](img/05.png)
 
 * **Directory Role Assignment:**  
-  ![Role Assignment - Helpdesk Admin](img/08_role_assignment.png)  
-  ![Role Confirmation - Jan Kowalski](img/09_role_confirmed.png)
+  ![Role Assignment - Helpdesk Admin](img/06.png)  
+  ![Role Confirmation - Jan Kowalski](img/07.png)
 
 ---
 
@@ -70,8 +68,8 @@ Implemented group-based access structure adhering to the Principle of Least Priv
 
 #### 📸 Documentation:
 * **Company Branding Configuration:**  
-  ![Company Branding Setup](img/10_company_branding_setup.png)  
-  ![Company Branding Preview](img/11_company_branding_preview.png)
+  ![Company Branding Setup](img/08.png)  
+  ![Company Branding Preview](img/09.png)
 
 ---
 
@@ -84,10 +82,10 @@ Executed immediate offboarding workflow following an HR request for employee ter
 
 #### 📸 Documentation:
 * **Session Revocation Prompt:**  
-  ![Revoke Active Sessions](img/12_revoke_sessions.png)
+  ![Revoke Active Sessions](img/10.png)
 
 * **Account Disabling Confirmation:**  
-  ![Account Disabled Status](img/13_account_disabled.png)
+  ![Account Disabled Status](img/11.png)
 
 ---
 
