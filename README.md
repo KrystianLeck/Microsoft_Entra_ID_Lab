@@ -17,7 +17,7 @@ This project demonstrates a real-world, "day-in-the-life" IT administration work
 | :--- | :--- | :--- |
 | **Etap 1: Onboarding** | User Provisioning & Identity Creation | User Attributes, Primary Domain, Temporary Credentials |
 | **Etap 2: RBAC & Groups** | Access Management & Least Privilege | Security Groups (`SG-*`), Entra Directory Roles |
-| **Etap 3: Branding** | Customization & Self-Service Analysis | Company Branding, |
+| **Etap 3: Branding** | Customization | Company Branding, |
 | **Etap 4: Offboarding** | Emergency Revocation & Account Securing | Active Session Revocation, Account Disabling |
 
 ---
