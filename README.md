@@ -1,4 +1,4 @@
-# 🛡️ Microsoft Entra ID – Practical Identity & Access Management (IAM) Administration Lab
+# Microsoft Entra ID – Practical Identity & Access Management (IAM) Administration Lab
 
 > **Environment:** Microsoft Entra ID (Azure Free Tier Custom Tenant)  
 > **Scope:** User Lifecycle Management, RBAC, Security Groups, Company Branding, Offboarding Procedures  
